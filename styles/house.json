@@ -1,0 +1,8 @@
+{
+  "touches": { "color": "4BA0FF" },
+  "video": { "background": "walt", "frameTint": 0.35, "loopCrossfade": 0.45, "loopMatch": true },
+  "pace": {
+    "drag": { "hold": 0.15, "duration": 1.0, "rest": 0.15 },
+    "swipe": { "duration": 0.5 }
+  }
+}

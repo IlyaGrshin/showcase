@@ -1,0 +1,8 @@
+.build/
+build/
+# Scenes, with their takes and renders beside them, stay on this Mac
+scenes/
+.DS_Store
+
+# Apple's phone images and AR models, downloaded locally, not redistributed
+assets/
